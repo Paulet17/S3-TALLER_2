@@ -1,0 +1,249 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #6a97ff, #020617);
+  color: var(--color-texto);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+}
+
+.hero-img img {
+  width: 200px;
+  border-radius: 20px;
+  background: white;
+  padding: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* =========================
+   BOTONES
+========================= */
+.btn {
+  background: linear-gradient(135deg, var(--color-secundario), #0ea5e9);
+  color: black;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* BOTÓN DISCRETO */
+
+.btn-link {
+  background: transparent;
+  color: var(--color-secundario);
+  padding: 0;
+  font-size: 0.9rem;
+  border-radius: 0;
+  text-decoration: underline;
+  margin-top: 0.5rem;
+  display: inline-block;
+}
+
+.btn-link:hover {
+  opacity: 0.7;
+}
+
+/* =========================
+   FEATURES
+========================= */
+#features {
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.features-box {
+  width: 100%;
+  max-width: 500px;
+}
+
+#features h2 {
+  margin-bottom: 1.5rem;
+}
+
+#features ul {
+  list-style: none;
+  padding: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+#features li {
+  background: rgba(255,255,255,0.05);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+.formulario {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255,255,255,0.05);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: none;
+  background: #e5e7eb;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px var(--color-secundario);
+  outline: none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 2rem;
+  opacity: 0.7;
+}
+
+/* =========================
+   GUÍA DE COMPONENTES
+========================= */
+.guia {
+  padding: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.guia h2 {
+  width: 100%;
+  max-width: 500px;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+/* COLORES */
+.color-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  color: white;
+}
+
+.primario {
+  background: var(--color-primario);
+}
+
+.secundario {
+  background: var(--color-secundario);
+  color: black;
+}
+
+/* INPUT DEMO */
+.guia input {
+  max-width: 400px;
+}
+
+/* FEATURES DEMO */
+.demo-features {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 400px;
+}
+
+.demo-features li {
+  background: rgba(255,255,255,0.05);
+  padding: 0.5rem 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-text,
+  .hero-img {
+    width: 50%;
+  }
+
+  .hero-img {
+    display: flex;
+    justify-content: center;
+  }
+}

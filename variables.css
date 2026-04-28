@@ -1,0 +1,10 @@
+/* =========================
+   CUSTOM PROPERTIES
+========================= */
+:root {
+  --color-primario: #6a97ff;
+  --color-secundario: #38bdf8;
+  --color-texto: #ffffff;
+  --espaciado: 1rem;
+  --radio: 10px;
+}
